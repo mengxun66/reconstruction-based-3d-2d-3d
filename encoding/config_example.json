@@ -1,0 +1,17 @@
+{
+  "models_dir": "path/to/reference_models",
+  "gh_definition": "path/to/encoding/mesh_definition.gh",
+  "output_dir": "path/to/mesh_export",
+  "layers": ["massing"],
+  "cases": [
+    {
+      "case": "LOW-01",
+      "model": "LOW-01.3dm",
+      "grid_id": "GUID of the saved 513 x 513 frame grid mesh",
+      "frame_id": "GUID of the saved rectangular frame curve (optional)",
+      "split_curve_ids": [],
+      "MaxH_m": 15.3,
+      "upper_height_m": 24
+    }
+  ]
+}

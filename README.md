@@ -6,16 +6,17 @@ The workflow encodes reference building massing models as stratified RGB height 
 
 ## Versions
 
-| Tag | Content |
+| Version | Content |
 |---|---|
-| `v1.1` | Revised manuscript: recalibrated height encoding, epoch-18 LoRA models, Python decoder and measurement program, revised Data S1–S3 |
-| `v1.0-initial-submission` | Repository state at initial submission. It used an earlier encoding and other checkpoints and is superseded by the current version; its LoRA weights are in the release `v1.0.0` |
+| `main` (this version) | Revised manuscript: recalibrated height encoding, epoch-18 LoRA models, Python decoder and measurement program, statistics and image-domain scripts, revised Data S1–S3 |
+| Release `v1.1` | LoRA weights of the revised manuscript (see `models/README.md`) |
+| Branch `archive/initial-submission`, release `v1.0.0` | Repository state and LoRA weights at initial submission; an earlier encoding and other checkpoints, superseded by the current version |
 
 ## Datasets
 
 | Name | Content |
 |---|---|
-| D1 | Reference geometry, measured within the site rectangle of each case at full height precision |
+| D1 | Reference geometry, measured within the hand-drawn site rectangle of each case at full height precision |
 | D1′ | Reference image decoded without generation (round trip) |
 | D2 | Reference stratified RGB height image |
 | D3 | Generated image |

@@ -10,3 +10,5 @@
 The development set (100 cases) was used for LoRA training, prompt construction and clustering; the 20-case checkpoint-diagnostic subsets of each domain were drawn from it and are not independent test cases. The held-out set (40 cases) was used only after checkpoint selection.
 
 `D1_model` values were measured on the original 3D models with earlier definitions and are not the evaluation reference; D1 is.
+
+License: CC BY-NC 4.0 (see `LICENSE` in the repository root); commercial use is not permitted.

@@ -17,3 +17,5 @@ All images are 512 × 512 PNG files named by the case identifier in Data S1 (for
 | `plaza_masks/` | Manual central-plaza masks used for the central plaza ratio | 420 |
 
 Images of the checkpoint diagnostic, the spatial-conditioning comparison and the design application are not included; their results are reported in the manuscript (Section 4.1, Tables 3–4, Figs. 20–21) and the settings are listed in Data S3.
+
+License: CC BY-NC 4.0 (see `LICENSE` in the repository root); commercial use is not permitted.

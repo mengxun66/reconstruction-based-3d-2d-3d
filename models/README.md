@@ -1,5 +1,7 @@
 # LoRA weights
 
+**License:** non-commercial research use only; the weights and any modified versions may not be redistributed. See [LICENSE](LICENSE) and, for the use restrictions inherited from Stable Diffusion v1.5, [LICENSE-CreativeML-OpenRAIL-M.txt](LICENSE-CreativeML-OpenRAIL-M.txt).
+
 The two stratified RGB LoRA weights are distributed as assets of the GitHub release `v1.1` (LoRA Weights v1.1); the grayscale baseline weights are listed for reference and are available from the corresponding author on request. The Stable Diffusion v1.5 base model is not redistributed.
 
 Base model: `v1-5-pruned-emaonly.safetensors`, SHA-256 `6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa`.

@@ -72,6 +72,13 @@ environment/     Software versions and generation settings
 
 Source architectural drawings, the reference 3D models and the unquantized band-height arrays are not redistributed because of copyright restrictions and may be obtained from the corresponding author upon reasonable request.
 
+## License
+
+- Code, data, images, masks and tables: [CC BY-NC 4.0](LICENSE). Commercial use is not permitted.
+- LoRA weights: non-commercial research use only, no redistribution of the weights or of modified versions, subject also to the CreativeML Open RAIL-M use restrictions of the Stable Diffusion v1.5 base model ([models/LICENSE](models/LICENSE)).
+
+For any other use, contact the corresponding author.
+
 ## Citation
 
 Liu, M., Zheng, H., Tan, B., Zhu, Y., Li, Z. Beyond Image Fidelity: Evaluating Geometric Recoverability in Diffusion-Generated Building Forms through a 3D–2D–3D Workflow. Manuscript under review.

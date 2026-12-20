@@ -1,0 +1,9 @@
+domain,summary,fitted_epochs,first_breakpoint,breakpoint,eligible,selected
+low,Mean,1-20,5.00,14.85,"16,18,20",18
+low,Mean,2-20,5.00,15.00,"16,18,20",18
+low,Median,1-20,8.00,14.35,"16,18,20",18
+low,Median,2-20,8.00,14.35,"16,18,20",18
+high,Mean,1-20,5.00,15.80,"16,18,20",18
+high,Mean,2-20,4.95,15.85,"16,18,20",18
+high,Median,1-20,7.60,14.05,"16,18,20",18
+high,Median,2-20,4.35,13.50,"14,16,18,20",18

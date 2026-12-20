@@ -1,0 +1,98 @@
+{
+  "low": {
+    "epoch": 18,
+    "checkpoint": "rgb_calibrated_low-000018.safetensors",
+    "candidate_epochs": [
+      16,
+      18,
+      20
+    ],
+    "terminal_change_epoch": 14.85,
+    "kid_mean": 0.024625034532547,
+    "kid_sd": 0.006547392893515491,
+    "n_subsets": 50,
+    "subset_wins_eligible": 45,
+    "subset_wins_all": 2,
+    "eligible_tied_minima": 0,
+    "all_tied_minima": 0,
+    "eligible_win_counts": {
+      "16": 0,
+      "18": 45,
+      "20": 5
+    },
+    "all_win_counts": {
+      "2": 0,
+      "4": 19,
+      "6": 0,
+      "8": 0,
+      "10": 0,
+      "12": 29,
+      "14": 0,
+      "16": 0,
+      "18": 2,
+      "20": 0
+    },
+    "runner_up_epoch": 20,
+    "pairwise_vs_runner_up": {
+      "wins": 45,
+      "losses": 5,
+      "ties": 0
+    },
+    "mean_gap_to_runner_up": 0.0025246976439158124,
+    "larger_sd_of_top_two": 0.0071937583768634005,
+    "within_noise": true,
+    "unrestricted_best_epoch": 12,
+    "unrestricted_best_kid_mean": 0.017526571455001833,
+    "unrestricted_best_before_terminal": true,
+    "archived_rgb_unrestricted_best_epoch": 12,
+    "archived_gray_unrestricted_best_epoch": 12
+  },
+  "high": {
+    "epoch": 18,
+    "checkpoint": "rgb_calibrated_high-000018.safetensors",
+    "candidate_epochs": [
+      16,
+      18,
+      20
+    ],
+    "terminal_change_epoch": 15.8,
+    "kid_mean": 0.014865042514801028,
+    "kid_sd": 0.0059402729922603025,
+    "n_subsets": 50,
+    "subset_wins_eligible": 26,
+    "subset_wins_all": 24,
+    "eligible_tied_minima": 0,
+    "all_tied_minima": 0,
+    "eligible_win_counts": {
+      "16": 19,
+      "18": 26,
+      "20": 5
+    },
+    "all_win_counts": {
+      "2": 0,
+      "4": 0,
+      "6": 4,
+      "8": 1,
+      "10": 0,
+      "12": 5,
+      "14": 1,
+      "16": 11,
+      "18": 24,
+      "20": 4
+    },
+    "runner_up_epoch": 16,
+    "pairwise_vs_runner_up": {
+      "wins": 31,
+      "losses": 19,
+      "ties": 0
+    },
+    "mean_gap_to_runner_up": 0.0014368538888295482,
+    "larger_sd_of_top_two": 0.0059402729922603025,
+    "within_noise": true,
+    "unrestricted_best_epoch": 18,
+    "unrestricted_best_kid_mean": 0.014865042514801028,
+    "unrestricted_best_before_terminal": false,
+    "archived_rgb_unrestricted_best_epoch": 20,
+    "archived_gray_unrestricted_best_epoch": 16
+  }
+}

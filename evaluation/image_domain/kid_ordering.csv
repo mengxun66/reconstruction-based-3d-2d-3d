@@ -1,0 +1,3 @@
+backbone,n_subsets,ordered_subsets,full_lt_simplified,simplified_lt_plain_sd,violating_subset_indices
+InceptionV3,50,40,40,50,2|4|5|9|15|19|22|27|38|47
+DINOv2,50,50,50,50,

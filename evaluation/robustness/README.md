@@ -12,4 +12,6 @@
 | `seeds_direction.csv` | Consistency of the error direction across seeds |
 | `seeds_decomposition.csv` | Decomposition of the error into seed-invariant and seed-induced parts |
 
+The five `seeds_*` tables are written by `seed_grayscale_stats.py` from Data S2 (together with the grayscale tables in `../grayscale_baseline/`). The central plaza ratio excludes plaza pixels that overlap the decoded building footprint.
+
 Manual site and plaza masks are fixed and do not change with the threshold. Bootstrap intervals use 10,000 case resamples with `numpy.random.default_rng(20261213)`.

@@ -13,4 +13,4 @@ Subfolders mirror the image folders in `data/`, and each mask carries the name o
 
 `plaza_masks.csv` links each case and version (`D1_raw` = D1, `D1_eval` = D1′, `D1_gray_eval`, `D4_rgb`, `D4_gray`, `D4_rgb_seed<value>`) to its mask.
 
-The D4 RGB mask of HIGH-05 was clipped to the site before measurement (4,325 of 23,371 pixels lay outside the site). The effect of plaza–building overlap on the central plaza ratio of the grayscale and seed images is reported in `evaluation/grayscale_baseline/sensitivity_cpr_overlap.csv`.
+The central plaza ratio counts only plaza pixels outside the decoded building footprint (Table A.1). The D4 RGB masks contain no such pixels (the mask of HIGH-05 was also clipped to the site: 4,325 of 23,371 pixels lay outside it). The grayscale and seed masks are kept as drawn; the measurement program reports their ratio including overlap pixels (`CPR_manual`), and the values in Data S2 and Tables S6–S7 subtract the pixels that overlap the decoded footprint.

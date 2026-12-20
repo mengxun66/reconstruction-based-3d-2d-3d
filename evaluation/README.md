@@ -1,6 +1,6 @@
 # Evaluation
 
-Result tables, one folder per analysis. Case-level parameters can be recomputed with `decoding/measurement_tool/` and the case lists in `geometric_recovery/`.
+Scripts and result tables, one folder per analysis. Case-level parameters can be recomputed with `decoding/measurement_tool/` and the case lists in `geometric_recovery/`; all statistics are recomputed from Data S2 by `geometric_recovery/recovery_stats.py` and `robustness/seed_grayscale_stats.py`, and the image-domain results from cached features by `image_domain/image_domain.py`.
 
 | Folder | Analysis | Manuscript |
 |---|---|---|

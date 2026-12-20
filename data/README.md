@@ -1,6 +1,6 @@
 # Images
 
-All images are 512 × 512 PNG files named by the case identifier in Data S1 (for example `LOW-13.png`, `EXT-HIGH-06.png`); seed-analysis and spatial-experiment images add the seed index or condition (for example `EXT-HIGH-03_seed1.png`). Prompts and seeds for every image are in Data S3.
+All images are 512 × 512 PNG files named by the case identifier in Data S1 (for example `LOW-13.png`, `EXT-HIGH-06.png`); seed-analysis and spatial-experiment images add the seed index or condition (for example `EXT-HIGH-03_seed1214680439.png`, with the seed value as in Data S3). Prompts and seeds for every image are in Data S3.
 
 | Folder | Content | Images |
 |---|---|---:|

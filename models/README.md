@@ -19,4 +19,4 @@ sd-scripts `train_network.py` with `networks.lora`; rank 32, alpha 32; learning 
 
 A continuous three-segment piecewise-linear model was fitted to the mean training loss per epoch; checkpoints at or after the terminal change point were eligible, and the eligible checkpoint with the lowest mean KID on a 20-case diagnostic subset of the training cases (50 subsets of 16 cases) was selected. This is an in-sample diagnostic; the held-out cases were not used. Scripts and results are in `evaluation/checkpoint_selection/`.
 
-The weights from the initial submission (RGB low-rise epoch 16, high-rise epoch 20, earlier encoding) remain attached to the release `v1.0-initial-submission`.
+The weights from the initial submission (`low_ep16.safetensors`, `high_ep20.safetensors`; earlier encoding) remain attached to the release `v1.0.0` (LoRA Weights v1.0.0) and are superseded.

@@ -8,7 +8,7 @@ The workflow encodes reference building massing models as stratified RGB height 
 
 | Tag | Content |
 |---|---|
-| `v1.1-revision` | Revised manuscript: recalibrated height encoding, epoch-18 LoRA models, Python decoder and measurement program, revised Data S1–S3 |
+| `v1.1` | Revised manuscript: recalibrated height encoding, epoch-18 LoRA models, Python decoder and measurement program, revised Data S1–S3 |
 | `v1.0-initial-submission` | Repository state at initial submission. It used an earlier encoding and other checkpoints and is superseded by the current version; its LoRA weights are in the release `v1.0.0` |
 
 ## Datasets
@@ -58,7 +58,6 @@ models/          Checksums of the LoRA weights (RGB weights as release assets)
 evaluation/      Checkpoint selection, image-domain metrics, geometric recovery, robustness, baselines
 data/            Reference and generated images (D2, D3) and manual plaza masks
 metadata/        Data S1–S3 and Supplementary Tables S1–S7
-examples/        Worked example (case LOW-13)
 environment/     Software versions and generation settings
 ```
 

@@ -54,9 +54,9 @@ Grayscale baseline: V = round(255 · z_roof / H₃), replicated in three channel
 ```text
 encoding/        Framing in Rhino/Grasshopper, vertical ray casting (C#), quantization (Python)
 decoding/        Python decoder and nine-parameter measurement program
-models/          LoRA weights (distributed as release assets) and their checksums
+models/          Checksums of the LoRA weights (RGB weights as release assets)
 evaluation/      Checkpoint selection, image-domain metrics, geometric recovery, robustness, baselines
-data/            Reference and generated images (D2, D3) for every experiment
+data/            Reference and generated images (D2, D3) and manual plaza masks
 metadata/        Data S1–S3 and Supplementary Tables S1–S7
 examples/        Worked example (case LOW-13)
 environment/     Software versions and generation settings
@@ -71,7 +71,7 @@ environment/     Software versions and generation settings
 | `metadata/Data_S3_prompts_seeds_settings.xlsx` | Prompts as run, seeds and generation settings for every experiment |
 | `metadata/Supplementary_Tables_S1-S7.xlsx` | Supplementary Tables S1–S7 |
 
-Source architectural drawings and other third-party materials are not redistributed because of copyright restrictions.
+Source architectural drawings, the reference 3D models and the unquantized band-height arrays are not redistributed because of copyright restrictions and may be obtained from the corresponding author upon reasonable request.
 
 ## Citation
 

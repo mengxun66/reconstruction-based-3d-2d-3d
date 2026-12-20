@@ -1,0 +1,259 @@
+{
+  "low": {
+    "event_sha256": "02cb14d4e0086240bf863a5cbb5db98d92807717cd53da5fdef075bfb9dc109e",
+    "color_aug": false,
+    "steps_per_epoch": 1040,
+    "total_steps": 20800,
+    "mean_matches_loss_epoch": true,
+    "mean_max_abs_delta": 4.325276959510349e-10,
+    "archived_rgb_loss_sha256": "8a67f259909d47fcafd023409848a909dd456f5b1a9514c7e5236d1793547f23",
+    "archived_rgb_terminal": 15.0,
+    "fit_variants": [
+      {
+        "summary": "Mean",
+        "fitted_epochs": "1-20",
+        "first": 5.0,
+        "terminal": 14.85,
+        "coefficients": [
+          0.01643198068465138,
+          -0.001018471473714302,
+          0.0005021547504618028,
+          0.00044259579183388953
+        ],
+        "slopes": [
+          -0.001018471473714302,
+          -0.0005163167232524991,
+          -7.372093141860955e-05
+        ],
+        "terminal_to_previous_slope_ratio": 0.14278238162461596,
+        "absolute_slope_ratio": 0.14278238162461596,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "summary": "Mean",
+        "fitted_epochs": "2-20",
+        "first": 5.0,
+        "terminal": 15.0,
+        "coefficients": [
+          0.017119333066444954,
+          -0.0011740499269581829,
+          0.0006725793653465271,
+          0.00043008236917331955
+        ],
+        "slopes": [
+          -0.0011740499269581829,
+          -0.0005014705616116558,
+          -7.138819243833624e-05
+        ],
+        "terminal_to_previous_slope_ratio": 0.1423576933587181,
+        "absolute_slope_ratio": 0.1423576933587181,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "summary": "Median",
+        "fitted_epochs": "1-20",
+        "first": 8.0,
+        "terminal": 14.35,
+        "coefficients": [
+          0.009612175319115636,
+          -0.0005029497770497245,
+          0.00015649990263226076,
+          0.0002996560354629362
+        ],
+        "slopes": [
+          -0.0005029497770497245,
+          -0.00034644987441746376,
+          -4.679383895452754e-05
+        ],
+        "terminal_to_previous_slope_ratio": 0.1350666933656962,
+        "absolute_slope_ratio": 0.1350666933656962,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "summary": "Median",
+        "fitted_epochs": "2-20",
+        "first": 8.0,
+        "terminal": 14.35,
+        "coefficients": [
+          0.009620705472798039,
+          -0.0005042618496550069,
+          0.00015821149981712842,
+          0.00029911652945805464
+        ],
+        "slopes": [
+          -0.0005042618496550069,
+          -0.0003460503498378785,
+          -4.693382037982384e-05
+        ],
+        "terminal_to_previous_slope_ratio": 0.1356271432807738,
+        "absolute_slope_ratio": 0.1356271432807738,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      }
+    ],
+    "first": 5.0,
+    "terminal": 14.85,
+    "coefficients": [
+      0.01643198068465138,
+      -0.001018471473714302,
+      0.0005021547504618028,
+      0.00044259579183388953
+    ],
+    "slopes": [
+      -0.001018471473714302,
+      -0.0005163167232524991,
+      -7.372093141860955e-05
+    ],
+    "terminal_to_previous_slope_ratio": 0.14278238162461596,
+    "absolute_slope_ratio": 0.14278238162461596,
+    "candidate_epochs": [
+      16,
+      18,
+      20
+    ]
+  },
+  "high": {
+    "event_sha256": "87c01570dbf13846f9036012e54836c302f83f444b9491457470db765ebaa65c",
+    "color_aug": false,
+    "steps_per_epoch": 960,
+    "total_steps": 19200,
+    "mean_matches_loss_epoch": true,
+    "mean_max_abs_delta": 8.766316249297912e-10,
+    "archived_rgb_loss_sha256": "8754755c2dc1e862549245916926c2cfac33f895951b07b204fec296aba9aa63",
+    "archived_rgb_terminal": 16.2,
+    "fit_variants": [
+      {
+        "summary": "Mean",
+        "fitted_epochs": "1-20",
+        "first": 5.0,
+        "terminal": 15.8,
+        "coefficients": [
+          0.025875313462604188,
+          -0.0014460342841215858,
+          0.0007321142265539946,
+          0.0006901791797610426
+        ],
+        "slopes": [
+          -0.0014460342841215858,
+          -0.0007139200575675912,
+          -2.3740877806548545e-05
+        ],
+        "terminal_to_previous_slope_ratio": 0.033254252426296135,
+        "absolute_slope_ratio": 0.033254252426296135,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "summary": "Mean",
+        "fitted_epochs": "2-20",
+        "first": 4.95,
+        "terminal": 15.85,
+        "coefficients": [
+          0.026221161520627596,
+          -0.001530204453867628,
+          0.0008215856759283734,
+          0.0006884427381088347
+        ],
+        "slopes": [
+          -0.001530204453867628,
+          -0.0007086187779392546,
+          -2.017603983041989e-05
+        ],
+        "terminal_to_previous_slope_ratio": 0.028472347132959347,
+        "absolute_slope_ratio": 0.028472347132959347,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "summary": "Median",
+        "fitted_epochs": "1-20",
+        "first": 7.6,
+        "terminal": 14.05,
+        "coefficients": [
+          0.017539167524422576,
+          -0.000891416001943404,
+          0.0002924378346030659,
+          0.0004444578692678011
+        ],
+        "slopes": [
+          -0.000891416001943404,
+          -0.0005989781673403381,
+          -0.00015452029807253698
+        ],
+        "terminal_to_previous_slope_ratio": 0.2579731724758156,
+        "absolute_slope_ratio": 0.2579731724758156,
+        "candidate_epochs": [
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "summary": "Median",
+        "fitted_epochs": "2-20",
+        "first": 4.35,
+        "terminal": 13.5,
+        "coefficients": [
+          0.018773651646053463,
+          -0.0012687529533014002,
+          0.0005864411122131124,
+          0.0005225101981909422
+        ],
+        "slopes": [
+          -0.0012687529533014002,
+          -0.0006823118410882878,
+          -0.0001598016428973456
+        ],
+        "terminal_to_previous_slope_ratio": 0.23420616978075873,
+        "absolute_slope_ratio": 0.23420616978075873,
+        "candidate_epochs": [
+          14,
+          16,
+          18,
+          20
+        ]
+      }
+    ],
+    "first": 5.0,
+    "terminal": 15.8,
+    "coefficients": [
+      0.025875313462604188,
+      -0.0014460342841215858,
+      0.0007321142265539946,
+      0.0006901791797610426
+    ],
+    "slopes": [
+      -0.0014460342841215858,
+      -0.0007139200575675912,
+      -2.3740877806548545e-05
+    ],
+    "terminal_to_previous_slope_ratio": 0.033254252426296135,
+    "absolute_slope_ratio": 0.033254252426296135,
+    "candidate_epochs": [
+      16,
+      18,
+      20
+    ]
+  }
+}

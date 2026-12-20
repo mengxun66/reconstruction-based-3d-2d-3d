@@ -1,0 +1,42 @@
+LoRA Weights License — Non-Commercial Research Use Only
+
+Copyright (c) 2026 Mengxun Liu, H. Zheng, B. Tan, Y. Zhu and Z. Li
+
+This license covers the LoRA weights released with the repository
+https://github.com/mengxun66/reconstruction-based-3d-2d-3d, including the files attached to its releases
+(rgb_calibrated_low-000018.safetensors, rgb_calibrated_high-000018.safetensors, low_ep16.safetensors,
+high_ep20.safetensors) and any grayscale-baseline weights provided on request (together, the "Weights").
+The Weights are a Derivative of the Model Stable Diffusion v1.5 and are also subject to the CreativeML
+Open RAIL-M license (LICENSE-CreativeML-OpenRAIL-M.txt in this folder). Where the two licenses differ, the
+more restrictive term applies.
+
+1. Permitted use. You may download and use the Weights only for non-commercial academic research,
+   teaching and the reproduction or evaluation of the results of the associated publication.
+
+2. No commercial use. You may not use the Weights, any modification of them, or images or other outputs
+   generated with them for any commercial purpose, including in or for a product, service, paid design
+   or consulting work, advertising, or the training or fine-tuning of models offered commercially.
+
+3. No redistribution. You may not redistribute, sublicense, sell, host for third-party access or
+   otherwise make available the Weights, or any fine-tuned, merged, converted, quantized or otherwise
+   modified version of them. Refer others to the official release instead.
+
+4. Modifications. You may modify the Weights for your own non-commercial research under the terms of
+   this license, but you may not distribute the modified weights without prior written permission.
+
+5. Use restrictions. You must comply with the use-based restrictions of Attachment A of the CreativeML
+   Open RAIL-M license, which apply to the Weights and to all their modifications, and you must require
+   anyone to whom you give access to outputs or results obtained with the Weights to comply with them.
+
+6. Attribution. Any publication, presentation or other work that uses the Weights or their outputs must
+   cite: Liu, M., Zheng, H., Tan, B., Zhu, Y., Li, Z. Beyond Image Fidelity: Evaluating Geometric
+   Recoverability in Diffusion-Generated Building Forms through a 3D-2D-3D Workflow.
+
+7. Permissions. Any use not expressly permitted here, including commercial use or redistribution,
+   requires prior written permission from the corresponding author (mxliu66@tongji.edu.cn).
+
+8. Termination. This license terminates automatically if you breach any of its terms. On termination you
+   must stop using the Weights and delete all copies, including modified versions.
+
+9. No warranty. The Weights are provided "as is", without warranty of any kind. The authors are not liable
+   for any claim, damage or other liability arising from the use of the Weights or their outputs.

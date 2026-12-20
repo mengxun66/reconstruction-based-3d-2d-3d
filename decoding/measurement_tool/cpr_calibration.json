@@ -1,0 +1,25 @@
+{
+  "method": "median_offset_bounded_by_unbuilt_area",
+  "offsets": {
+    "known_site_auto_plaza": 0.016933250113446957,
+    "image_only": 0.018537042310658013
+  },
+  "training_cohort": "heldout40_out_of_fold",
+  "training_cases": 40,
+  "fold_offsets": {
+    "known_site_auto_plaza": [
+      0.014066317853147655,
+      0.01467538649117639,
+      0.016983286031620956,
+      0.016933250113446957,
+      0.018623699213041273
+    ],
+    "image_only": [
+      0.018537042310658013,
+      0.013801651027058166,
+      0.020437767615336885,
+      0.018566715967528083,
+      0.018537042310658013
+    ]
+  }
+}

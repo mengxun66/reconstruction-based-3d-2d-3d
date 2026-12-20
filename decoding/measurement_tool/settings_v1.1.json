@@ -1,0 +1,18 @@
+{
+  "method_version": "1.1.0",
+  "threshold_source": "spec_default_author_approved",
+  "gray_mapping": "D1_fixed_zero255_v1 (verified training PNGs; mean RGB for generated images)",
+  "reference_policy": "D1_raw_absolute_layers_fixed_bbox",
+  "D1_bbox_padding_px": 0,
+  "LOW": {"base_m": [0, 8, 16], "layer_thickness_m": [8, 8, 8], "gray_max_m": 24, "thresholds_8bit": [25, 25, 25]},
+  "HIGH": {"base_m": [0, 20, 40], "layer_thickness_m": [20, 20, 20], "gray_max_m": 60, "thresholds_8bit": [25, 25, 25]},
+  "shared": {"floor_height": 3.0, "min_building_height": 3.0, "min_component_area": 50,
+    "neck_ratio_threshold": 0.2, "min_body_area_ratio": 0.05, "max_neck_radius": 60, "max_split_depth": 4,
+    "output_decimals": 6},
+  "auto_masks": {"background_tolerance": 0, "sparse_axis_fraction": 0.0025, "site_padding_px_at_512": 6,
+    "exterior_plaza_weight": 0.7, "plaza_aspect_weight": 0.35, "plaza_bridge_px_at_512": 0,
+    "minimum_building_height": 3.0, "minimum_component_px_at_512": 50},
+  "background_sensitivity_tolerance": 24,
+  "connectivity": 8,
+  "percentile_method": "linear"
+}

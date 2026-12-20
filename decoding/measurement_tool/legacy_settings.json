@@ -1,0 +1,32 @@
+{
+  "method_version": "1.0.0",
+  "LOW": {
+    "height_step": 8.0,
+    "sample_heights_m": [8, 16, 24]
+  },
+  "HIGH": {
+    "height_step": 20.0,
+    "sample_heights_m": [20, 40, 60]
+  },
+  "shared": {
+    "floor_height": 3.0,
+    "min_building_height": 3.0,
+    "min_component_area": 50,
+    "neck_ratio_threshold": 0.2,
+    "min_body_area_ratio": 0.05,
+    "max_neck_radius": 60,
+    "max_split_depth": 4,
+    "maxh_mode": "robust",
+    "output_decimals": 6
+  },
+  "mask_thresholds": {
+    "plaza_blue_min": 140,
+    "plaza_blue_over_green": 1.25,
+    "plaza_blue_over_red": 1.25,
+    "site_green_min": 100,
+    "site_green_over_red": 1.5,
+    "site_green_over_blue": 1.1
+  },
+  "connectivity": 8,
+  "percentile_method": "linear"
+}

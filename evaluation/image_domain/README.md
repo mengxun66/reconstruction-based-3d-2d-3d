@@ -1,58 +1,23 @@
-# KID evaluation
+# Image domain
 
-This folder contains the script used to calculate Kernel Inception Distance (KID) between one reference image set and one or more generated image sets.
+Paired KID and DINOv2 self-organizing-map analysis of the reference images (D2) and the generated images (D3).
 
-## Requirements
+| File | Content |
+|---|---|
+| `image_domain.py` | Recomputes every table below from the cached features (CPU, about 1 min) |
+| `extract_features.py` | Re-extracts the features from the images in `data/` (GPU recommended; downloads the InceptionV3 and DINOv2 weights) |
+| `features/` | Cached InceptionV3 (2,048-d) and DINOv2 ViT-L/14 (1,024-d, L2-normalized) features of the 480 images; `index.csv` lists the image, case and SHA-256 of every row |
+| `kid_results.csv` | KID mean and SD over 50 paired subsets: Full, Simplified and Plain SD against D2 (development), held-out D3 against held-out D2 |
+| `kid_per_subset.csv`, `kid_subsets.csv` | KID of every subset and the cases in each subset |
+| `kid_ordering.csv` | Subsets in which KID(Full) < KID(Simplified) < KID(Plain SD) |
+| `som_main_K5.json` | SOM trained on D2 with Full D3 projected (K = 5): cluster counts, transition matrix, node occupancy, retention |
+| `som_main_K3_7.csv` | K = 3–7 sensitivity: retention, chance agreement, Cohen's κ with 95 % bootstrap interval (Table S1) |
+| `som_simplified_K5.json` | SOM trained on Full D3 with Simplified D3 projected (K = 5) |
+| `case_assignments.csv` | Best-matching unit and cluster of every case |
 
-```bash
-pip install torch torchvision torchmetrics[image] torch-fidelity pillow numpy matplotlib
+```
+pip install numpy scikit-learn clean-fid minisom==2.3.5
+python image_domain.py
 ```
 
-## Usage
-
-```bash
-python kid_evaluation.py \
-  --reference-dir "PATH/TO/D2" \
-  --reference-label "D2" \
-  --generated "LoRA-D3=PATH/TO/D3_MAIN" \
-  --generated "Simplified prompt=PATH/TO/D3_SIMPLE" \
-  --generated "Plain SD=PATH/TO/D3_PLAIN" \
-  --expected-n 100 \
-  --subsets 50 \
-  --subset-size 16 \
-  --seed 42 \
-  --output-dir "PATH/TO/OUTPUT" \
-  --stem "KID_internal_100" \
-  --title "Distributional distance to reference D2" \
-  --annotate-ratios
-```
-
-For the external 40-case test, replace the reference and generated-image paths and set:
-
-```bash
---expected-n 40
-```
-
-## Protocol
-
-* InceptionV3 feature dimension: 2048
-* KID subsets: 50
-* Subset size: 16
-* Random seed: 42
-* Reported value: KID mean ± subset standard deviation
-
-KID is a set-level metric and does not use case-level image pairing.
-
-## Outputs
-
-For example, when `--stem "KID_internal_100"` is used, the script produces:
-
-```text
-KID_internal_100_results.csv
-KID_internal_100_image_manifest.csv
-KID_internal_100_run_metadata.json
-KID_internal_100_bar.png
-KID_internal_100_bar.svg
-KID_internal_100_bar.pdf
-```
-
+KID values are in raw units (× 10³ in the manuscript). Recomputation from the cached features reproduces the SOM results exactly and the KID values to within 2 × 10⁻⁷ (floating-point summation order). The cached features were extracted with Python 3.10, torch 2.1.2 (CUDA 11.8), torchvision 0.16.2, clean-fid 0.1.35 and Pillow 11.0; re-extraction on other hardware may differ in the last digits.

@@ -1,47 +1,13 @@
 # Evaluation
 
-This folder contains the evaluation scripts and derived results used in the manuscript.
+Scripts and result tables, one folder per analysis. Case-level parameters can be recomputed with `decoding/measurement_tool/` and the case lists in `geometric_recovery/`; all statistics are recomputed from Data S2 by `geometric_recovery/recovery_stats.py` and `robustness/seed_grayscale_stats.py`, and the image-domain results from cached features by `image_domain/image_domain.py`.
 
-The evaluation is organized into three parts:
+| Folder | Analysis | Manuscript |
+|---|---|---|
+| `checkpoint_selection/` | Result tables: piecewise-linear fit of the training loss, diagnostic KID of every checkpoint, fitting-specification sensitivity | Section 3.4.2, Section 4.1, Table A.4 |
+| `image_domain/` | KID (InceptionV3, DINOv2), SOM projection, cluster transition, K = 3–7 sensitivity | Sections 3.6.1, 4.2, 4.3, Table S1 |
+| `geometric_recovery/` | NMAE, CCC, Wasserstein distance, permutation and Wilcoxon tests with Holm adjustment, group comparison | Sections 3.6.2, 4.4, 4.5 |
+| `robustness/` | Round trip (D1′), decoding-threshold sensitivity, five-seed analysis | Section 4.4.3, Tables S2–S4 |
+| `grayscale_baseline/` | Grayscale vs stratified RGB comparison, background-failure and plaza-overlap sensitivity | Sections 3.5, 4.7, Table S7 |
 
-## 1. Checkpoint diagnostics
-
-`checkpoint_diagnostics/` contains the script used to evaluate saved LoRA checkpoints using:
-
-- EMA-smoothed training-loss plateau detection;
-- KID evaluation across checkpoints;
-- fixed case-specific generation seeds;
-- repeated random subsets of 16 cases from a fixed 20-case diagnostic set.
-
-Checkpoint selection follows a two-stage rule. The loss curve is first used to identify the plateau-qualified interval, after which the checkpoint with the lowest mean KID within that interval is selected. Epoch 16 was selected for the low-rise LoRA and epoch 20 for the high-rise LoRA.
-
-## 2. Image-domain evaluation
-
-`image_domain/` contains scripts and derived outputs for:
-
-- KID comparison between D2 reference images and generated images;
-- comparison with Plain Stable Diffusion;
-- simplified-prompt ablation;
-- DINOv2 feature extraction;
-- self-organizing map analysis;
-- cluster retention, transition, and occupancy analysis.
-
-The SOM reference map is trained only on the designated reference feature set, while comparison images are projected onto the fixed map.
-
-## 3. Morphological recovery
-
-`morphological_recovery/` contains scripts and derived results for comparing the original morphological parameters (D1) with the reconstructed parameters (D4).
-
-The analyses include:
-
-- normalized mean absolute error;
-- Lin’s concordance correlation coefficient;
-- normalized Wasserstein distance;
-- paired Wilcoxon signed-rank tests;
-- matched-pairs rank-biserial correlation;
-- pair-preserving bootstrap confidence intervals;
-- held-out test evaluation.
-
-## Reproducibility
-
-Input paths may need to be updated before running the scripts. Software versions are listed in the repository `environment/` folder. Case identifiers, prompts, dataset partitions, and generation seeds are provided in the corresponding metadata files.
+Case-level results of the seed analysis are in Data S2 (sheet `D4_seeds`); summaries of the spatial-conditioning comparison and the design application are given in Tables 3–4 of the manuscript.

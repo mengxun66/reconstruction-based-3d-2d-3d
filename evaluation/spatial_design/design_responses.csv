@@ -1,0 +1,5 @@
+label_change,parameter,expected,opposite,tied,mean_difference
+courtyard vs spine-branch,BCR,17,1,2,0.08320943611819728
+courtyard vs spine-branch,CPR,5,13,2,-0.014104020514455796
+centralized vs scattered,VCI,5,8,7,-0.036921954675222614
+centralized vs scattered,n_blocks (fewer expected),3,4,13,-0.2

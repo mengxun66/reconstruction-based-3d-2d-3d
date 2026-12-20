@@ -10,6 +10,8 @@ Subfolders mirror the image folders in `data/`, and each mask carries the name o
 | `D3_dev_100/`, `D3_heldout_40/` | Generated RGB images (D4 RGB) | 100 + 40 |
 | `D3_gray_heldout_40/` | Generated grayscale images | 40 |
 | `D3_seeds_heldout_20x5/` | Five-seed images (`<case>_seed<value>.png`) | 100 |
+| `spatial_site_mask/`, `spatial_site_mask_controlnet/` | Spatial-conditioning images with a site mask, without and with ControlNet | 20 + 20 |
+| `design_base_brief/`, `design_layout_variant/` | Design-application images, base brief and layout variant | 20 + 20 |
 
 `plaza_masks.csv` links each case and version (`D1_raw` = D1, `D1_eval` = D1′, `D1_gray_eval`, `D4_rgb`, `D4_gray`, `D4_rgb_seed<value>`) to its mask.
 

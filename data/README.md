@@ -13,9 +13,11 @@ All images are 512 × 512 PNG files named by the case identifier in Data S1 (for
 | `D3_plainSD_dev_100/` | Stable Diffusion v1.5 without LoRA | 100 |
 | `D3_seeds_heldout_20x5/` | 20 held-out cases × 5 shared seeds | 100 |
 | `D3_gray_heldout_40/` | Grayscale baseline, held-out set | 40 |
+| `spatial_conditioning/` | Spatial-conditioning comparison: unconstrained, site mask, site mask + ControlNet | 60 |
+| `design_application/` | Design application on an L-shaped and a pentagonal site: base brief, layout and concentration variants | 60 |
 | `site_masks/` | Hand-drawn site masks, one per case, shared by all versions | 140 |
-| `plaza_masks/` | Manual central-plaza masks used for the central plaza ratio | 420 |
+| `plaza_masks/` | Manual central-plaza masks used for the central plaza ratio | 500 |
 
-Images of the checkpoint diagnostic, the spatial-conditioning comparison and the design application are not included; their results are reported in the manuscript (Section 4.1, Tables 3–4, Figs. 20–21) and the settings are listed in Data S3.
+Images of the checkpoint diagnostic are not included; its results are reported in Section 4.1 and the settings are listed in Data S3.
 
 License: CC BY-NC 4.0 (see `LICENSE` in the repository root); commercial use is not permitted.

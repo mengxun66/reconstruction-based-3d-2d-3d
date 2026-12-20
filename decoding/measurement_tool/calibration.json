@@ -1,0 +1,65 @@
+{
+  "settings": {
+    "background_tolerance": 12,
+    "sparse_axis_fraction": 0.015,
+    "site_padding_px_at_512": 5,
+    "exterior_plaza_weight": 0.4,
+    "plaza_aspect_weight": 0.35,
+    "plaza_bridge_px_at_512": 10,
+    "minimum_building_height": 3.0,
+    "minimum_component_px_at_512": 50
+  },
+  "folds": {
+    "0": {
+      "background_tolerance": 12,
+      "sparse_axis_fraction": 0.015,
+      "site_padding_px_at_512": 5,
+      "exterior_plaza_weight": 0.4,
+      "plaza_aspect_weight": 0.35,
+      "plaza_bridge_px_at_512": 10,
+      "minimum_building_height": 3.0,
+      "minimum_component_px_at_512": 50
+    },
+    "1": {
+      "background_tolerance": 12,
+      "sparse_axis_fraction": 0.015,
+      "site_padding_px_at_512": 5,
+      "exterior_plaza_weight": 0.4,
+      "plaza_aspect_weight": 0.35,
+      "plaza_bridge_px_at_512": 10,
+      "minimum_building_height": 3.0,
+      "minimum_component_px_at_512": 50
+    },
+    "2": {
+      "background_tolerance": 12,
+      "sparse_axis_fraction": 0.015,
+      "site_padding_px_at_512": 5,
+      "exterior_plaza_weight": 0.4,
+      "plaza_aspect_weight": 0.35,
+      "plaza_bridge_px_at_512": 10,
+      "minimum_building_height": 3.0,
+      "minimum_component_px_at_512": 50
+    },
+    "3": {
+      "background_tolerance": 12,
+      "sparse_axis_fraction": 0.015,
+      "site_padding_px_at_512": 5,
+      "exterior_plaza_weight": 0.4,
+      "plaza_aspect_weight": 0.35,
+      "plaza_bridge_px_at_512": 10,
+      "minimum_building_height": 3.0,
+      "minimum_component_px_at_512": 50
+    },
+    "4": {
+      "background_tolerance": 12,
+      "sparse_axis_fraction": 0.015,
+      "site_padding_px_at_512": 5,
+      "exterior_plaza_weight": 0.4,
+      "plaza_aspect_weight": 0.35,
+      "plaza_bridge_px_at_512": 10,
+      "minimum_building_height": 3.0,
+      "minimum_component_px_at_512": 50
+    }
+  },
+  "calibration_cases": 40
+}

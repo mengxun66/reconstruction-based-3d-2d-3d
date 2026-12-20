@@ -44,7 +44,7 @@ A channel is therefore 255 only where solid geometry reaches the top of its band
 - A channel is active when C_k ≥ 25 (the same threshold for R, G and B).
 - Roof height z_roof is taken from the highest active band; occupied height z_occ is the sum of the active band thicknesses, each assumed continuous from its band base.
 - Footprint pixels require z_roof ≥ 3 m, in 8-connected components of at least 50 pixels.
-- Parameters are measured within the site rectangle of each case (Data S2, sheet `D1`). The central plaza ratio uses manually annotated plaza masks, with plaza–building overlap pixels removed.
+- Parameters are measured within the hand-drawn site mask of each case (`data/site_masks/`), shared by all versions of the case. The central plaza ratio uses manually annotated plaza masks (`data/plaza_masks/`).
 - Nine parameters: maximum height, average height, height standard deviation, tower–podium index, floor area ratio, building coverage ratio, linear extension index, central plaza ratio and volume concentration index (definitions in Table A.1 of the manuscript).
 
 Grayscale baseline: V = round(255 · z_roof / H₃), replicated in three channels, decoded with z_roof = H₃ · V / 255 and z_occ = z_roof.
@@ -56,7 +56,7 @@ encoding/        Framing in Rhino/Grasshopper, vertical ray casting (C#), quanti
 decoding/        Python decoder and nine-parameter measurement program
 models/          Checksums of the LoRA weights (RGB weights as release assets)
 evaluation/      Checkpoint selection, image-domain metrics, geometric recovery, robustness, baselines
-data/            Reference and generated images (D2, D3) and manual plaza masks
+data/            Reference and generated images (D2, D3), site masks and manual plaza masks
 metadata/        Data S1–S3 and Supplementary Tables S1–S7
 environment/     Software versions and generation settings
 ```

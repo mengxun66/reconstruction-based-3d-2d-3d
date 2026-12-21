@@ -7,6 +7,7 @@
 | `controlnet_vs_mask.csv` | Table 2: effect of adding the ControlNet outline to the site mask |
 | `design_means.csv` | Table 3: mean parameters per design brief and prompt variant |
 | `design_responses.csv` | Responses to the layout and concentration label changes (expected, opposite, tied) |
+| `connection_swap_pairs.csv` | Table S8: 40 connected/separated pairs, measured within the design site: building blocks (8-connected components), major components (at least 10% of the footprint), minimum gap between major components, VCI, responses (expected, opposite, tied) and whether the pair met the example criteria fixed before generation |
 | `outside_site.csv` | Share of the decoded footprint outside the site per case and condition |
 | `cases_<condition>.csv`, `plaza_manual.csv` | Case lists and plaza masks for re-measuring the images with `decoding/measurement_tool` |
 

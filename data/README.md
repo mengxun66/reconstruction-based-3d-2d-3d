@@ -15,6 +15,7 @@ All images are 512 × 512 PNG files named by the case identifier in Data S1 (for
 | `D3_gray_heldout_40/` | Grayscale baseline, held-out set | 40 |
 | `spatial_conditioning/` | Spatial-conditioning comparison: unconstrained, site mask, site mask + ControlNet | 60 |
 | `design_application/` | Design application on an L-shaped and a pentagonal site: base brief, layout and concentration variants | 60 |
+| `design_application/connection_swap/` | Volume-connection swap on the same sites: connected_volume and separated_volume, label only and label with spatial description (Table S8, Figure A.2) | 80 |
 | `site_masks/` | Hand-drawn site masks, one per case, shared by all versions | 140 |
 | `plaza_masks/` | Manual central-plaza masks used for the central plaza ratio | 500 |
 

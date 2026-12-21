@@ -58,7 +58,7 @@ decoding/        Python decoder and nine-parameter measurement program
 models/          Checksums of the LoRA weights (RGB weights as release assets)
 evaluation/      Checkpoint selection, image-domain metrics, geometric recovery, robustness, baselines
 data/            Reference and generated images (D2, D3), site masks and manual plaza masks
-metadata/        Data S1–S3 and Supplementary Tables S1–S7
+metadata/        Data S1–S3 and Supplementary Tables S1–S8
 environment/     Software versions and generation settings
 ```
 
@@ -66,10 +66,10 @@ environment/     Software versions and generation settings
 
 | File | Content |
 |---|---|
-| `metadata/Data_S1_case_metadata.xlsx` | Case metadata, dataset role, height domain, layout label, image file names, experiment membership |
+| `metadata/Data_S1_case_metadata.xlsx` | Case metadata, dataset role, height domain, image file names, experiment membership |
 | `metadata/Data_S2_geometric_parameters.xlsx` | Case-level parameters: D1, D1′ (RGB and grayscale), D4 (RGB, grayscale, five seeds), D1_model, IQR denominators |
 | `metadata/Data_S3_prompts_seeds_settings.xlsx` | Prompts as run, seeds and generation settings for every experiment |
-| `metadata/Supplementary_Tables_S1-S7.xlsx` | Supplementary Tables S1–S7 |
+| `metadata/Supplementary_Tables_S1-S8.xlsx` | Supplementary Tables S1–S8 |
 
 Source architectural drawings, the reference 3D models and the unquantized band-height arrays are not redistributed because of copyright restrictions and may be obtained from the corresponding author upon reasonable request.
 
